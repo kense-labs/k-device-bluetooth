@@ -1,7 +1,7 @@
 namespace device_bluetooth;
 
 import std;
-import .internal.core;
+import .internal.device_bluetooth_core;
 
 struct BtAdapter {
     radio_on: bool = true,
@@ -26,7 +26,7 @@ fn open_channel(bt: BtAdapter&, channel: i64) -> RfcommResult {
     if !bt.radio_on || !bt.paired {
         return RfcommResult { ok: false, rc: 1, channel: 0 };
     }
-    if !core::rfcomm_channel_ok(channel) {
+    if !device_bluetooth_core::rfcomm_channel_ok(channel) {
         return RfcommResult { ok: false, rc: 2, channel: 0 };
     }
     if bt.open_ch == channel {

@@ -1,4 +1,4 @@
-namespace core;
+namespace device_bluetooth_core;
 
 import std;
 
