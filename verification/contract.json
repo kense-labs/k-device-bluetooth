@@ -1,0 +1,8 @@
+{
+  "scope": "经典蓝牙 RFCOMM 通道打开器，校验设备已配对、射频在线与通道号 1..30 范围，防止重复占用已开通道。",
+  "domain": "配对态、射频开关、通道号 0..31 共 32 组 RFCOMM 通道校验。",
+  "mutant": [
+    "    if !bt.radio_on || !bt.paired {",
+    "    if !bt.radio_on {"
+  ]
+}
