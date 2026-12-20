@@ -1,6 +1,6 @@
 # k-device-bluetooth
 
-K1125 · 经典蓝牙通信 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1125 · 经典蓝牙通信 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 经典蓝牙 RFCOMM 通道打开器，校验设备已配对、射频在线与通道号 1..30 范围，防止重复占用已开通道。
 
@@ -11,7 +11,7 @@ K1125 · 经典蓝牙通信 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_bluetooth;`：
 
 ```sh
-k add kense-labs/k-device-bluetooth --version "^0.1.0"
+k add kense-labs/k-device-bluetooth --version "^0.1.1"
 k lock
 k audit
 ```
