@@ -15,14 +15,14 @@ struct RfcommResult {
     channel: i64  = 0,
 }
 
-fn bluetooth_diagnostic(rc: i64) -> const u8[:] {
+inline fn bluetooth_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "Bluetooth radio off or remote device not paired"; }
     if rc == 2 { return "RFCOMM channel out of 1..30 range"; }
     return "RFCOMM channel already open";
 }
 
-fn open_channel(bt: BtAdapter&, channel: i64) -> RfcommResult {
+inline fn open_channel(bt: BtAdapter&, channel: i64) -> RfcommResult {
     if !bt.radio_on || !bt.paired {
         return RfcommResult { ok: false, rc: 1, channel: 0 };
     }
